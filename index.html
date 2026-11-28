@@ -462,6 +462,7 @@
           <label class="fd-item fd-all"><input type="checkbox" data-all><span>All Software</span><b></b></label>
           <div class="fd-sep"></div>
           <label class="fd-item"><input type="checkbox" value="python"><span>Python</span><b></b></label>
+          <label class="fd-item"><input type="checkbox" value="cpp"><span>C++</span><b></b></label>
           <label class="fd-item"><input type="checkbox" value="opencv"><span>OpenCV / vision</span><b></b></label>
           <label class="fd-item"><input type="checkbox" value="pyside"><span>PySide6 (GUI)</span><b></b></label>
           <label class="fd-item"><input type="checkbox" value="webdev"><span>HTML / CSS / JavaScript</span><b></b></label>
@@ -478,15 +479,15 @@
 
     <div class="grid" id="grid">
 
-      <article class="card reveal card--go" data-cat="robotics" id="p-arm" data-tools="inventor paramopt invstress fusionsim mujoco opencv ansys calibration python soldering sourcing dfm testing fusion prototyping genfab printing assembly">
+      <article class="card reveal card--go" data-cat="robotics" id="p-arm" data-tools="inventor paramopt invstress fusionsim mujoco opencv ansys calibration python cpp aiassist soldering sourcing dfm testing fusion prototyping genfab printing assembly">
         <div class="ph ph--robotics">
           <img src="img/arm/cover-arm.jpg" alt="CAD render of a 6-DOF robotic arm reaching toward a Bambu Lab X1C 3D printer" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" loading="lazy">
           <span class="tag">Robotics</span>
         </div>
         <div class="card-body">
           <h3>6-DOF Robotic Arm</h3>
-          <p>A solo-designed 6-DOF arm built to tend a Bambu Lab X1C on its own, reaching through the printer door to swap the finished magnetic flex plate, dump the parts, and reload the next plate with no human in the loop. The arm is now printed and assembled, with a bevel-differential wrist and self-designed printed cycloidal reducers. The next stage is the tending cycle, guided by an arm-mounted AprilTag vision system. <strong>Pose the 3D model in the details.</strong></p>
-          <div class="tools" data-clamp><span class="tool">Autodesk Inventor</span><span class="tool">Parametric optimization</span><span class="tool">Inventor stress analysis</span><span class="tool">Fusion simulation</span><span class="tool">MuJoCo motion simulation</span><span class="tool">OpenCV / vision</span><span class="tool">Ansys Mechanical</span><span class="tool">Calibration</span><span class="tool">Python</span><span class="tool">Soldering</span><span class="tool">Sourcing &amp; procurement</span><span class="tool">Design for manufacturing</span><span class="tool">Physical testing</span><span class="tool">Autodesk Fusion</span><span class="tool">Prototyping</span><span class="tool">General fabrication</span><span class="tool">3D printing (FDM)</span><span class="tool">Assembly</span><button type="button" class="tools-more" hidden aria-label="Show all skills"></button></div>
+          <p>A solo-designed 6-DOF arm built to tend a Bambu Lab X1C on its own: open the printer door, pull the finished magnetic flex plate, pop the parts off at a dump station, then put the plate back and close the door. The whole cycle is planned in a MuJoCo digital twin, and I’m now testing the printed arm one joint at a time on a bench rig. <strong>Pose the 3D model in the details.</strong></p>
+          <div class="tools" data-clamp><span class="tool">Autodesk Inventor</span><span class="tool">Parametric optimization</span><span class="tool">Inventor stress analysis</span><span class="tool">Fusion simulation</span><span class="tool">MuJoCo motion simulation</span><span class="tool">OpenCV / vision</span><span class="tool">Ansys Mechanical</span><span class="tool">Calibration</span><span class="tool">Python</span><span class="tool">C++</span><span class="tool">AI-assisted development</span><span class="tool">Soldering</span><span class="tool">Sourcing &amp; procurement</span><span class="tool">Design for manufacturing</span><span class="tool">Physical testing</span><span class="tool">Autodesk Fusion</span><span class="tool">Prototyping</span><span class="tool">General fabrication</span><span class="tool">3D printing (FDM)</span><span class="tool">Assembly</span><button type="button" class="tools-more" hidden aria-label="Show all skills"></button></div>
           <a class="card-link" href="#" data-study="arm">Details <span class="arrow">→</span></a>
         </div>
       </article>
@@ -660,7 +661,7 @@
     </div>
     <div class="mx-tools reveal">
       <button type="button" id="mxAll" class="mx-toggle-all" aria-controls="mxTable">Expand all</button>
-      <span class="mx-hint">38 skills &middot; 13 projects &middot; 102 links</span>
+      <span class="mx-hint">39 skills &middot; 13 projects &middot; 104 links</span>
     </div>
     <div class="mx-wrap reveal"><table class="mx" id="mxTable">
       <caption class="sr-only">Skills against the projects that used them. Rows are skills grouped by category; columns are projects.</caption>
@@ -1185,7 +1186,7 @@
       </tbody>
       <tbody class="cat" data-cat="sw">
         <tr class="mx-cat">
-          <th scope="row"><button type="button" class="mx-catbtn" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>Software <i><span class="mx-lg">8 skills &middot; 11 links</span><span class="mx-sm">8 &middot; 11</span></i></button></th>
+          <th scope="row"><button type="button" class="mx-catbtn" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>Software <i><span class="mx-lg">9 skills &middot; 13 links</span><span class="mx-sm">9 &middot; 13</span></i></button></th>
           <td data-c="0" class="agg on"><span></span></td>
           <td data-c="1" class="agg"></td>
           <td data-c="2" class="agg"></td>
@@ -1215,8 +1216,8 @@
           <td data-c="11" class="on"><span></span><span class="sr-only">used</span></td>
           <td data-c="12"></td>
         </tr>
-        <tr class="mx-row" hidden><th scope="row"><b>2</b><button type="button" class="mx-skill" data-skill="aiassist"><span class="mx-lg">AI-assisted development</span><span class="mx-sm">AI-assisted</span></button></th>
-          <td data-c="0"></td>
+        <tr class="mx-row" hidden><th scope="row"><b>3</b><button type="button" class="mx-skill" data-skill="aiassist"><span class="mx-lg">AI-assisted development</span><span class="mx-sm">AI-assisted</span></button></th>
+          <td data-c="0" class="on"><span></span><span class="sr-only">used</span></td>
           <td data-c="1"></td>
           <td data-c="2"></td>
           <td data-c="3"></td>
@@ -1228,6 +1229,21 @@
           <td data-c="9"></td>
           <td data-c="10"></td>
           <td data-c="11" class="on"><span></span><span class="sr-only">used</span></td>
+          <td data-c="12"></td>
+        </tr>
+        <tr class="mx-row" hidden><th scope="row"><b>1</b><button type="button" class="mx-skill" data-skill="cpp"><span class="mx-lg">C++</span><span class="mx-sm">C++</span></button></th>
+          <td data-c="0" class="on"><span></span><span class="sr-only">used</span></td>
+          <td data-c="1"></td>
+          <td data-c="2"></td>
+          <td data-c="3"></td>
+          <td data-c="4"></td>
+          <td data-c="5"></td>
+          <td data-c="6"></td>
+          <td data-c="7"></td>
+          <td data-c="8"></td>
+          <td data-c="9"></td>
+          <td data-c="10"></td>
+          <td data-c="11"></td>
           <td data-c="12"></td>
         </tr>
         <tr class="mx-row" hidden><th scope="row"><b>1</b><button type="button" class="mx-skill" data-skill="git"><span class="mx-lg">Git &amp; GitHub Pages</span><span class="mx-sm">Git / Pages</span></button></th>
@@ -1323,7 +1339,7 @@
       </tbody>
     </table></div>
     <p class="mx-read" id="mxRead" role="status" aria-live="polite">&nbsp;</p>
-    <p class="mx-also reveal"><b>Also worked with</b> (no project on this site yet): FreeCAD &middot; C++ &middot; MATLAB &middot; Lathe &middot; Machining</p>
+    <p class="mx-also reveal"><b>Also worked with</b> (no project on this site yet): FreeCAD &middot; MATLAB &middot; Lathe &middot; Machining</p>
   </div>
 </section>
 
@@ -1489,8 +1505,8 @@
     <button class="cs-close" aria-label="Close details">✕</button>
     <span class="kicker">Details · In progress</span>
     <h3 id="csArmTitle" style="font-size:1.6rem;margin-top:6px">6-DOF Robotic Arm</h3>
-    <p class="cs-meta">Mechanical + controls design · Arm built, printer tending in progress · Role: everything (concept, CAD, analysis, controls)</p>
-    <p>This 6-DOF arm is built to run a 3D printer with no human in the loop: reach into a Bambu Lab X1C, pull the finished magnetic flex plate, flex it over a bin to dump the parts, and reload the next plate (the full remove–dump–restock–reload cycle). It relies on mechanical design and arm-mounted vision instead of expensive hardware. The arm is now printed and assembled; getting it to run that cycle is the next stage.</p>
+    <p class="cs-meta">Mechanical + controls design · Arm built, bench testing in progress · Role: concept, CAD, analysis and controls</p>
+    <p>This 6-DOF arm is built to run a 3D printer with no human in the loop: open the door of a Bambu Lab X1C, pull the finished magnetic flex plate, pop the parts off at a dump station, then put the plate back and close the door. The arm is printed and assembled, and I’m now testing it one joint at a time on a bench rig.</p>
 
     <div class="cs-3d">
       <div class="cs-3d-head">
@@ -1514,16 +1530,18 @@
 
     <div class="cs-stats">
       <div class="cs-stat"><div class="n">6</div><div class="l">degrees of freedom</div></div>
-      <div class="cs-stat"><div class="n">886 mm</div><div class="l">max reach (CAD)</div></div>
+      <div class="cs-stat"><div class="n">896 mm</div><div class="l">max reach (CAD)</div></div>
       <div class="cs-stat"><div class="n">&lt;1 mm</div><div class="l">target endpoint accuracy</div></div>
       <div class="cs-stat"><div class="n">~$2,500</div><div class="l">working budget</div></div>
     </div>
 
     <h4>How it's engineered</h4>
-    <div class="cs-sub"><h5>A reducer matched to every joint</h5><p>A slewing-ring bearing at the base, a 100:1 harmonic drive at the shoulder, and self-designed printed cycloidal reducers at the elbow and wrist. A torque budget checked against as-built CAD masses confirmed the worst cases (~25&nbsp;N·m at the shoulder, ~9&nbsp;N·m at the elbow).</p></div>
-    <div class="cs-sub"><h5>Bevel-differential spherical wrist</h5><p>A roll–pitch–roll wrist whose three axes meet at one point, driven by two forearm NEMA&nbsp;17s through a 1:1 bevel differential. Together the motors pitch the wrist; opposed, they roll it. Sized to stay FDM-printable with no belt tensioner.</p></div>
+    <div class="cs-sub"><h5>A reducer matched to every joint</h5><p>The base turns on a slewing-ring bearing through a 5:1 belt, the shoulder through a 100:1 harmonic drive, and the elbow and forearm roll through cycloidal reducers I designed and printed (13:1 and 16:1). A static torque budget re-run with the real motors puts the worst cases at about 24&nbsp;N·m at the shoulder and 14&nbsp;N·m at the elbow, with at least 2.6× margin at both.</p></div>
+    <div class="cs-sub"><h5>Bevel-differential spherical wrist</h5><p>A roll–pitch–roll wrist whose three axes meet at one point: two forearm NEMA&nbsp;17s drive a 1:1 bevel differential through 4:1 belts. Together the motors pitch the wrist; opposed, they roll it. The design had assumed a 60&nbsp;N pull to peel the plate off its magnetic bed, more than the wrist could hold. I measured 21.6&nbsp;N on a cold plate, and the torque budget shows the wrist can hold that.</p></div>
     <div class="cs-sub"><h5>Inside-out AprilTag vision</h5><p>Three arm-mounted cameras track fixed AprilTags to servo the endpoint from ~5–10&nbsp;mm of raw mechanical accuracy down to a sub-millimeter target. Putting the cameras on the arm drops the errors that matter out of the measurement; bench tests set a ~12&nbsp;px detection floor before any hardware existed.</p></div>
     <div class="cs-sub"><h5>Fail-safe passive tool changer</h5><p>A spring-backed ball detent on a three-vee kinematic coupling that only releases at the dock, so a power loss never drops a tool. The first tool is a self-locking flex-plate gripper that keeps its grip with no power; both parts cleared Ansys FEA in carbon-filled PPA at ~2.5–3.6× safety factor.</p></div>
+    <div class="cs-sub"><h5>The full cycle in the digital twin</h5><p>I planned the whole cycle in the MuJoCo twin as timed motion: 45 segments, about 144&nbsp;s from opening the printer door to closing it. Every swept path is screened for collisions, and that screening caught contacts the end-pose checks had missed, mostly with the carried plate, which the first carry drove 17&nbsp;mm into the dump station’s flex bar.</p></div>
+    <div class="cs-sub"><h5>Bench testing, one joint at a time</h5><p>A Teensy 4.1 drives TMC2209 stepper drivers over single-wire UART, wired like one channel of the planned carrier PCB. The base, shoulder, forearm roll and one wrist motor have run under its firmware so far. Before the current version touched a motor, it ran unmodified against a simulator of the drivers, and the real drivers’ reply delay (203&nbsp;µs) came within 5&nbsp;µs of the prediction.</p></div>
     <h4>Gallery</h4>
     <div class="cs-gallery" style="grid-template-columns:repeat(2,1fr)">
       <figure><img src="img/arm/full-assembly.jpg" alt="CAD of the full work cell: the 6-DOF arm beside a Bambu Lab X1C printer marked with AprilTags, a filament spool rack on top, and the plate holder and dump station" loading="lazy"><figcaption>The full assembly: the arm beside the Bambu Lab X1C it's built to tend, with the plate holder and dump station that complete the cycle. The AprilTags on the printer are the vision system's targets.</figcaption></figure>
@@ -1535,9 +1553,9 @@
       <img src="img/arm/twin-pose.jpg" alt="MuJoCo simulation of the arm, in blue, reaching into a translucent model of the Bambu Lab X1C printer, with its three cameras' fields of view drawn as cyan, magenta and yellow wireframe pyramids" loading="lazy">
       <figcaption>The digital twin in MuJoCo: one of the arm's task poses, reaching through the printer door. The coloured wireframes are the fields of view of its three arm-mounted cameras.</figcaption>
     </figure>
-    <p style="font-size:.9rem;color:var(--muted)">Still to come as the build progresses: the custom carrier PCB, the visual-servoing pipeline, and the arm running the tending cycle.</p>
+    <p style="font-size:.9rem;color:var(--muted)">Still to come as the build progresses: the custom carrier PCB, vision on the arm itself, and the full tending cycle on real hardware.</p>
     <h4>Skills &amp; tools</h4>
-    <div class="cs-skills"><span>Autodesk Inventor</span><span>Parametric optimization</span><span>Inventor stress analysis</span><span>Fusion simulation</span><span>MuJoCo motion simulation</span><span>OpenCV / vision</span><span>Ansys Mechanical</span><span>Calibration</span><span>Python</span><span>Soldering</span><span>Sourcing &amp; procurement</span><span>Design for manufacturing</span><span>Physical testing</span><span>Autodesk Fusion</span><span>Prototyping</span><span>General fabrication</span><span>3D printing (FDM)</span><span>Assembly</span></div>
+    <div class="cs-skills"><span>Autodesk Inventor</span><span>Parametric optimization</span><span>Inventor stress analysis</span><span>Fusion simulation</span><span>MuJoCo motion simulation</span><span>OpenCV / vision</span><span>Ansys Mechanical</span><span>Calibration</span><span>Python</span><span>C++</span><span>AI-assisted development</span><span>Soldering</span><span>Sourcing &amp; procurement</span><span>Design for manufacturing</span><span>Physical testing</span><span>Autodesk Fusion</span><span>Prototyping</span><span>General fabrication</span><span>3D printing (FDM)</span><span>Assembly</span></div>
   </div>
 </div>
 
@@ -2043,7 +2061,7 @@
       <div class="cs-stat"><div class="n">1 file</div><div class="l">~235 KB · no framework, no build step</div></div>
       <div class="cs-stat"><div class="n">7 viewers</div><div class="l">interactive CAD, loaded on demand</div></div>
       <div class="cs-stat"><div class="n">144×</div><div class="l">biggest CAD-to-web size reduction</div></div>
-      <div class="cs-stat"><div class="n">38 × 13</div><div class="l">skills × projects, one source of truth</div></div>
+      <div class="cs-stat"><div class="n">39 × 13</div><div class="l">skills × projects, one source of truth</div></div>
     </div>
 
     <h4>How it was built</h4>
@@ -2058,7 +2076,7 @@
     <code>git push</code>.</p></div>
     <div class="cs-sub"><h5>One source of truth for the skills</h5><p>Each card lists its skills once, as a
     data attribute, and the filter, the chips and the capability matrix are all generated from it, so the
-    102 links can’t get out of sync.</p></div>
+    104 links can’t get out of sync.</p></div>
 
     <h4>Skills &amp; tools</h4>
     <div class="cs-skills"><span>HTML / CSS / JavaScript</span><span>three.js (WebGL)</span><span>Git &amp; GitHub Pages</span><span>AI-assisted development</span><span>Python</span></div>
@@ -2766,8 +2784,8 @@
     var KIN = {"pivots":{"base>j1":{"point":[0.4,0,0.625],"axis":[0,1,0]},"j1>j2":{"point":[0.3005,0.1217,0.6075],"axis":[0,0,1]},"j2>j3":{"point":[0.3005,0.4967,0.6075],"axis":[0,0,1]},"j3>j4":{"point":[0.2981,0.8717,0.6092],"axis":[0,1,0]},"j4>j56":{"point":[0.2981,0.8717,0.6092],"axis":[0,0,1]},"j56>ee":{"point":[0.2981,0.8717,0.6092],"axis":[0,1,0]}},"explodeDir":{"j1":[0,1,0],"j2":[0,2,0],"j3":[0,3,0],"j4":[0,4,0],"ee":[0,5,0]}};
     var JOINTS = [
       ['base>j1','j1','J1 · base',-175,50,'Base yaw: swings the whole arm toward the printer.'],
-      ['j1>j2','j2','J2 · shoulder',-100,100,'Shoulder pitch: the primary reach into the workspace.'],
-      ['j2>j3','j3','J3 · elbow',-140,140,'Elbow pitch: bends the arm. Natural reach is elbow-high.'],
+      ['j1>j2','j2','J2 · shoulder',-26,100,'Shoulder pitch: the primary reach into the workspace.'],
+      ['j2>j3','j3','J3 · elbow',-160,141.5,'Elbow pitch: bends the arm. Natural reach is elbow-high.'],
       ['j3>j4','j4','J4 · roll',-180,180,'Forearm roll: spins the wrist about the forearm axis.'],
       ['j4>j56','j56','J5 · pitch',-120,120,'Wrist pitch: tilts the tool up and down.'],
       ['j56>ee','ee','J6 · tool',-180,180,'Tool roll: spins the gripper about the tool axis.']
