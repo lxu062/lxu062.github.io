@@ -1516,7 +1516,7 @@
         </div>
       </div>
       <div class="cs-3d-stage" id="armStage">
-        <button class="cs-3d-load" id="armLoad">Load 3D model<span>≈2.5 MB · WebGL · arm + printer work cell</span></button>
+        <button class="cs-3d-load" id="armLoad">Load 3D model<span>≈3.2 MB · WebGL · arm + printer work cell</span></button>
       </div>
       <div class="cs-3d-ctrl">
         <button class="btn3d" id="armPose" disabled aria-pressed="false">Pose joints</button>
@@ -1541,6 +1541,10 @@
     <div class="cs-sub"><h5>Inside-out AprilTag vision</h5><p>Three arm-mounted cameras track fixed AprilTags to servo the endpoint from ~5–10&nbsp;mm of raw mechanical accuracy down to a sub-millimeter target. Putting the cameras on the arm drops the errors that matter out of the measurement; bench tests set a ~12&nbsp;px detection floor before any hardware existed.</p></div>
     <div class="cs-sub"><h5>Fail-safe passive tool changer</h5><p>A spring-backed ball detent on a three-vee kinematic coupling that only releases at the dock, so a power loss never drops a tool. The first tool is a self-locking flex-plate gripper that keeps its grip with no power; both parts cleared Ansys FEA in carbon-filled PPA at ~2.5–3.6× safety factor.</p></div>
     <div class="cs-sub"><h5>The full cycle in the digital twin</h5><p>I planned the whole cycle in the MuJoCo twin as timed motion: 45 segments, about 144&nbsp;s from opening the printer door to closing it. Every swept path is screened for collisions, and that screening caught contacts the end-pose checks had missed, mostly with the carried plate, which the first carry drove 17&nbsp;mm into the dump station’s flex bar.</p></div>
+    <div class="cs-gallery" style="grid-template-columns:repeat(2,1fr)">
+      <figure><img src="img/arm/twin-carry.jpg" alt="MuJoCo render of the arm beside a see-through Bambu Lab X1C with its door open: faded copies of the arm peel the orange build plate and pull it out through the door, and the solid arm holds the plate high above the printer" loading="lazy"><figcaption>The planned carry in the twin, in one frame, with the other steps faded. Lower routes either drove the plate into the printer or leaned the shoulder past its stop, so I route the plate up and over.</figcaption></figure>
+      <figure><img src="img/arm/twin-dump-station.jpg" alt="MuJoCo render of the arm pressing the orange build plate into a teal flex bar on top of an aluminium-extrusion frame with a bin inside, the see-through printer behind it" loading="lazy"><figcaption>The press step at the dump station, in the twin: the plate’s far edge sits in the flex bar’s slot while the arm presses the near end down.</figcaption></figure>
+    </div>
     <div class="cs-sub"><h5>Bench testing, one joint at a time</h5><p>A Teensy 4.1 drives TMC2209 stepper drivers over single-wire UART, wired like one channel of the planned carrier PCB. The base, shoulder, forearm roll and one wrist motor have run under its firmware so far. Before the current version touched a motor, it ran unmodified against a simulator of the drivers, and the real drivers’ reply delay (203&nbsp;µs) came within 5&nbsp;µs of the prediction.</p></div>
     <h4>Gallery</h4>
     <div class="cs-gallery" style="grid-template-columns:repeat(2,1fr)">
@@ -2072,7 +2076,7 @@
     the model’s real vertices, for the worst angle in a full rotation, then checked by projecting every
     vertex into screen space.</p></div>
     <div class="cs-sub"><h5>Plain HTML</h5><p>It’s one file with one style block and one script block, and there’s
-    nothing to install. None of the 10.7&nbsp;MB of CAD models downloads until you ask, and deploying is
+    nothing to install. None of the 11.4&nbsp;MB of CAD models downloads until you ask, and deploying is
     <code>git push</code>.</p></div>
     <div class="cs-sub"><h5>One source of truth for the skills</h5><p>Each card lists its skills once, as a
     data attribute, and the filter, the chips and the capability matrix are all generated from it, so the
