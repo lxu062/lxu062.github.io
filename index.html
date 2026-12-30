@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Leon Xu · Mechanical Engineering</title>
 <meta name="description" content="Leon Xu, Mechanical Engineering student at the University of Michigan. Design, simulation, and fabrication: robotic arms, custom FEA tools, and championship robotics." />
+<link rel="canonical" href="https://lxu062.github.io/" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -1352,7 +1353,7 @@
     <a class="mail" href="mailto:lxu062@gmail.com">lxu062@gmail.com</a>
     <div class="contact-links">
       <a href="https://github.com/lxu062" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
-      <a href="Leon_Xu_Resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Résumé (PDF)</a>
+      <a href="Leon_Xu_Resume.pdf" data-goatcounter-click="resume-pdf" data-goatcounter-title="Résumé PDF" class="btn btn-ghost" target="_blank" rel="noopener">Résumé (PDF)</a>
       <a href="https://www.linkedin.com/in/leonxu-me" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
@@ -2368,6 +2369,12 @@
 
   // case-study modals
   function closeStudy(ov){ ov.querySelectorAll('video').forEach(function(v){ v.pause(); }); ov.classList.remove('open'); document.body.classList.remove('cs-lock'); }
+  function countOpen(name, ov){   // visitor counter: which project details get opened
+    try{
+      var h = ov.querySelector('h3');
+      if(window.goatcounter && goatcounter.count) goatcounter.count({path:'card-' + name, title:h ? h.textContent.trim() : name, event:true, referrer:''});
+    }catch(err){}   // never let the counter get in the way of opening a card
+  }
   document.querySelectorAll('[data-study]').forEach(function(el){
     var target = el.closest('.card') || el;   // whole card opens the details
     target.addEventListener('click', function(e){
@@ -2376,6 +2383,7 @@
       if(!ov) return;
       ov.classList.add('open'); document.body.classList.add('cs-lock');
       var c = ov.querySelector('.cs-close'); if(c) c.focus();
+      countOpen(el.dataset.study, ov);
     });
   });
   document.querySelectorAll('.cs-overlay').forEach(function(ov){
@@ -2962,5 +2970,7 @@
   }, {threshold:.12});
   document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
 </script>
+<!-- visitor counter: goatcounter.com, no cookies -->
+<script data-goatcounter="https://leonx.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </body>
 </html>
